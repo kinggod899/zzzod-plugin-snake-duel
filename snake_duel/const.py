@@ -1,0 +1,9 @@
+APP_ID = 'snake_duel'
+APP_NAME = '蛇对蛇试玩'
+DEFAULT_GROUP = False
+NEED_NOTIFY = False
+INTERNAL_APP = False
+SCREEN_INFO_DIR = 'screen_info'
+MENU: str = '蛇对蛇-开始'
+PLAY: str = '蛇对蛇-对局'
+RESULT: str = '蛇对蛇-结算'

@@ -1,0 +1,22 @@
+{
+  "id": "snake_duel",
+  "name": "蛇对蛇试玩",
+  "summary": "配置好次数在蛇对蛇界面开始挑战，虽然策略很多，但效果很一般，挂个几百局应该能拿一抽吧",
+  "version": "0.1.0",
+  "versionCode": 1,
+  "author": {
+    "name": "kinggod899",
+    "url": "https://github.com/kinggod899"
+  },
+  "homepage": "https://github.com/kinggod899/zzzod-plugin-snake-duel",
+  "cover": "assets/cover.webp",
+  "risk": [
+    "automation",
+    "ocr"
+  ],
+  "compatibility": {
+    "minAppVersion": "2.0.0",
+    "minCoreApiVersion": 1,
+    "python": ">=3.11"
+  }
+}

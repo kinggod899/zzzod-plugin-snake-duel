@@ -1,0 +1,11 @@
+[project]
+name = "zzzod-plugin-snake-duel"
+version = "0.1.0"
+description = "ZenlessZoneZero-OneDragon plugin: 蛇对蛇试玩"
+requires-python = ">=3.11"
+readme = "README.md"
+license = { text = "MIT" }
+
+[tool.ruff]
+line-length = 88
+target-version = "py311"

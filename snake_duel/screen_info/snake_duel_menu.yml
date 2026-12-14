@@ -1,0 +1,25 @@
+screen_id: snake_duel_menu
+screen_name: 蛇对蛇-开始
+app_id: snake_duel
+pc_alt: false
+area_list:
+- area_name: 蛇对蛇
+  area_type: text
+  id_mark: true
+  pc_rect:
+  - 1385
+  - 555
+  - 1485
+  - 605
+  text: 蛇对蛇
+  lcs_percent: 0.75
+- area_name: 开始游戏
+  area_type: text
+  id_mark: true
+  pc_rect:
+  - 1580
+  - 1000
+  - 1830
+  - 1054
+  text: 开始游戏
+  lcs_percent: 0.75

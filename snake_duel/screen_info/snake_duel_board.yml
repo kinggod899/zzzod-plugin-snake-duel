@@ -1,0 +1,39 @@
+screen_id: snake_duel_board
+screen_name: 蛇对蛇-对局
+app_id: snake_duel
+pc_alt: false
+area_list:
+- area_name: 加速
+  area_type: text
+  id_mark: true
+  pc_rect:
+  - 1690
+  - 990
+  - 1745
+  - 1038
+  text: 加速
+  lcs_percent: 0.75
+- area_name: 返回
+  area_type: text
+  id_mark: true
+  pc_rect:
+  - 228
+  - 990
+  - 290
+  - 1038
+  text: 返回
+  lcs_percent: 0.75
+- area_name: 棋盘
+  area_type: none
+  pc_rect:
+  - 485
+  - 202
+  - 1435
+  - 1028
+- area_name: 计分板
+  area_type: none
+  pc_rect:
+  - 490
+  - 46
+  - 1428
+  - 123

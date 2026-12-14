@@ -1,0 +1,39 @@
+screen_id: snake_duel_result
+screen_name: 蛇对蛇-结算
+app_id: snake_duel
+pc_alt: false
+area_list:
+- area_name: 本局成绩
+  area_type: text
+  id_mark: true
+  pc_rect:
+  - 675
+  - 467
+  - 865
+  - 528
+  text: 本局成绩
+  lcs_percent: 0.75
+- area_name: 再次挑战
+  area_type: text
+  id_mark: true
+  pc_rect:
+  - 1672
+  - 988
+  - 1770
+  - 1040
+  text: 再次挑战
+  lcs_percent: 0.75
+- area_name: 本次分数
+  area_type: none
+  pc_rect:
+  - 686
+  - 546
+  - 1240
+  - 603
+- area_name: 空白
+  area_type: none
+  pc_rect:
+  - 792
+  - 894
+  - 1125
+  - 972
